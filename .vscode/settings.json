@@ -1,0 +1,10 @@
+{
+  "java.project.sourcePaths": [
+    "quanly"
+  ],
+  "java.project.outputPath": "quanly/out",
+  "java.debug.settings.forceBuildBeforeLaunch": true,
+  "java.project.referencedLibraries": [
+    "quanly/lib/**/*.jar"
+  ]
+}

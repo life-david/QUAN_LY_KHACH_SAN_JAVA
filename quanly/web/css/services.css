@@ -1,0 +1,17 @@
+@import url("./page.css");
+
+.hero {
+    border-left: 6px solid #0891b2;
+}
+
+.customer-booking-section {
+    margin: 14px 0 16px;
+}
+
+.service-booking-form {
+    margin-top: 10px;
+}
+
+.customer-booked-table {
+    margin-top: 12px;
+}

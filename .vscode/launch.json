@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Run WebServer",
+      "request": "launch",
+      "mainClass": "project.WebServer",
+      "cwd": "${workspaceFolder}/quanly",
+      "classPaths": [
+        "${workspaceFolder}/quanly",
+        "${workspaceFolder}/quanly/lib/*",
+        "${workspaceFolder}/quanly/out"
+      ]
+    },
+    {
+      "type": "java",
+      "name": "Run Main",
+      "request": "launch",
+      "mainClass": "project.Main",
+      "cwd": "${workspaceFolder}/quanly",
+      "classPaths": [
+        "${workspaceFolder}/quanly",
+        "${workspaceFolder}/quanly/lib/*",
+        "${workspaceFolder}/quanly/out"
+      ]
+    }
+  ]
+}
